@@ -1,0 +1,4 @@
+node_modules/
+dist/
+/start-set.html
+/start-set-preview.png
