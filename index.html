@@ -1,15 +1,136 @@
 <!doctype html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="format-detection" content="telephone=no" />
-    <meta name="theme-color" content="#101115" />
-    <meta name="description" content="Start Set — студия разработки сайтов, веб-приложений и дизайна для бизнеса." />
-    <title>START SET — Цифровая студия</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="theme-color" content="#101115">
+  <meta name="description" content="Start Set — студия разработки сайтов, веб-приложений и цифрового дизайна для бизнеса.">
+  <title>START SET — Цифровая студия</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./sculpture.js"></script>
+  <script defer src="./main.js"></script>
+</head>
+<body>
+  <div class="site shell" data-motion="off">
+    <header class="topbar">
+      <span class="brand" role="img" aria-label="Start Set">
+        <svg viewBox="0 0 968 548" width="79" height="45" fill="none" stroke-width="34" stroke-linejoin="round" aria-hidden="true">
+          <defs>
+            <!-- Center lines traced from the START SET wordmark. -->
+            <g id="brand-outline">
+              <path id="brand-line-1" pathLength="1" d="M146 79H17V530H146"/><path id="brand-line-2" pathLength="1" d="M0 17H403"/><path id="brand-line-3" pathLength="1" d="M192 17V548"/>
+              <path id="brand-line-4" pathLength="1" d="M254 547V79H385V547"/><path id="brand-line-5" pathLength="1" d="M254 305H385"/><path id="brand-line-6" pathLength="1" d="M448 547V17H575V154H448"/>
+              <path id="brand-line-7" pathLength="1" d="M494 216H592"/><path id="brand-line-8" pathLength="1" d="M543 216V547"/><path id="brand-line-9" pathLength="1" d="M802 529H637V17H968"/>
+              <path id="brand-line-10" pathLength="1" d="M850 17V547"/><path id="brand-line-11" pathLength="1" d="M802 79H699V467H802"/><path id="brand-line-12" pathLength="1" d="M699 305H804"/>
+            </g>
+          </defs>
+          <g>
+              <use href="#brand-outline" stroke="#7e8498" stroke-width="42" opacity=".55"/>
+              <g class="brand-base" stroke="#fff">
+                <use href="#brand-line-1"/><use href="#brand-line-2"/><use href="#brand-line-3"/><use href="#brand-line-4"/>
+                <use href="#brand-line-5"/><use href="#brand-line-6"/><use href="#brand-line-7"/><use href="#brand-line-8"/>
+                <use href="#brand-line-9"/><use href="#brand-line-10"/><use href="#brand-line-11"/><use href="#brand-line-12"/>
+              </g>
+              <g class="brand-ink" stroke="#000">
+                <use href="#brand-line-1"/><use href="#brand-line-2"/><use href="#brand-line-3"/><use href="#brand-line-4"/>
+                <use href="#brand-line-5"/><use href="#brand-line-6"/><use href="#brand-line-7"/><use href="#brand-line-8"/>
+                <use href="#brand-line-9"/><use href="#brand-line-10"/><use href="#brand-line-11"/><use href="#brand-line-12"/>
+              </g>
+          </g>
+        </svg>
+      </span>
+      <div class="top-controls">
+        <span class="top-note mono"><span class="cross">+</span> СТУДИЯ ВЕБ-РАЗРАБОТКИ</span>
+        <button type="button" class="motion-toggle" role="switch" aria-checked="false" hidden>Анимации</button>
+      </div>
+      <a class="phone" href="tel:+79091729652">+7 909 172-96-52</a>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="headline">
+        <div class="hero-copy">
+          <p class="eyebrow mono"><span></span> ПРОЕКТИРУЕМ И РАЗРАБАТЫВАЕМ</p>
+          <h1 id="headline"><span>Цифровые</span> <span>решения<span class="period">.</span></span></h1>
+          <p class="intro">Создаём сайты, веб-приложения и дизайн, которые помогают бизнесу решать конкретные задачи.</p>
+          <div class="since mono"><span class="since-line"></span> РАБОТАЕМ С 2018 ГОДА</div>
+        </div>
+        <figure class="plate" aria-hidden="true">
+          <div class="plate-meta mono"><span><i></i> START SET / 3D</span><span>FIG. 01</span></div>
+          <svg class="guides" viewBox="0 0 560 435" preserveAspectRatio="xMidYMid slice" fill="none">
+            <path d="M280 49v337M72 217.5h416" stroke="#899efe" stroke-opacity=".25" stroke-dasharray="3 6"/>
+            <circle cx="280" cy="218" r="144" stroke="#8298f2" stroke-opacity=".24"/>
+            <circle cx="280" cy="218" r="124" stroke="#8298f2" stroke-opacity=".18" stroke-dasharray="2 5"/>
+            <path d="M276 74h8m-4-4v8M276 362h8m-4-4v8M132 218h8m-4-4v8M420 218h8m-4-4v8" stroke="#a4b5ff" stroke-opacity=".55"/>
+          </svg>
+          <canvas class="sculpture"></canvas>
+          <div class="plate-meta plate-bottom mono"><span>ПРОСТРАНСТВЕННЫЙ УЗЕЛ</span><span class="meter"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        </figure>
+      </section>
+      <section class="services" aria-labelledby="services">
+        <div class="section-head">
+          <div><p class="mono section-index">01 / НАПРАВЛЕНИЯ</p><h2 id="services">Что мы делаем</h2></div>
+          <p class="mono section-note">ТРИ НАПРАВЛЕНИЯ СТУДИИ <span class="cross">+</span></p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card-face">
+              <div class="card-top">
+                <svg class="service-icon" width="29" height="29" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="4" y="5" width="24" height="22" rx="2"/><path d="M4 12h24m-13 5-3 3 3 3m2-6 3 3-3 3M8 8.5h1m2 0h1"/>
+                </svg>
+                <span class="mono card-index">01 / WEB</span>
+              </div>
+              <h3>Разработка сайтов</h3>
+              <p>Корпоративные сайты, лендинги и интернет-магазины.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-face">
+              <div class="card-top">
+                <svg class="service-icon" width="29" height="29" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m16 4 12 6.5-12 6.6L4 10.5 16 4ZM4 16l12 6.5L28 16M4 21.5l12 6.5 12-6.5"/><path d="M16 8.5v4M14 10.5h4"/>
+                </svg>
+                <span class="mono card-index">02 / APPS</span>
+              </div>
+              <h3>Веб-приложения</h3>
+              <p>Личные кабинеты, порталы и сервисы для бизнес-процессов.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-face">
+              <div class="card-top">
+                <svg class="service-icon" width="29" height="29" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 3v26M3 16h26M16 6l10 10-10 10L6 16 16 6Z"/><circle cx="16" cy="16" r="4" fill="#17191f"/>
+                </svg>
+                <span class="mono card-index">03 / DESIGN</span>
+              </div>
+              <h3>Цифровой дизайн</h3>
+              <p>Интерфейсы, визуальный стиль и дизайн-системы.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <span class="brand" role="img" aria-label="Start Set">
+        <svg viewBox="0 0 968 548" width="79" height="45" fill="none" stroke-width="34" stroke-linejoin="round" aria-hidden="true">
+          <use href="#brand-outline" stroke="#7e8498" stroke-width="42" opacity=".55"/>
+          <g class="brand-base" stroke="#fff">
+            <use href="#brand-line-1"/><use href="#brand-line-2"/><use href="#brand-line-3"/><use href="#brand-line-4"/>
+            <use href="#brand-line-5"/><use href="#brand-line-6"/><use href="#brand-line-7"/><use href="#brand-line-8"/>
+            <use href="#brand-line-9"/><use href="#brand-line-10"/><use href="#brand-line-11"/><use href="#brand-line-12"/>
+          </g>
+          <g class="brand-ink" stroke="#000">
+            <use href="#brand-line-1"/><use href="#brand-line-2"/><use href="#brand-line-3"/><use href="#brand-line-4"/>
+            <use href="#brand-line-5"/><use href="#brand-line-6"/><use href="#brand-line-7"/><use href="#brand-line-8"/>
+            <use href="#brand-line-9"/><use href="#brand-line-10"/><use href="#brand-line-11"/><use href="#brand-line-12"/>
+          </g>
+        </svg>
+      </span>
+      <span class="mono footer-domain">START-SET.RU</span>
+      <a class="phone" href="tel:+79091729652">+7 909 172-96-52</a>
+    </footer>
+  </div>
+</body>
 </html>
